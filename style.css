@@ -1,0 +1,19 @@
+.sord{
+    width: 900px;
+    height: 900px; 
+    border: 15px solid rgb(41, 12, 12);
+    margin: auto;
+    background-color: rgb(252, 230, 197);
+    text-align: center;
+    padding: 7px;
+}
+
+.lol{
+    padding-top: 25px;
+}
+
+.lol1{
+    font-size: 21px;
+    text-align: start;
+
+}
